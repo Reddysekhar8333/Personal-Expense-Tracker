@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block title %}Home - Expense Tracker{% endblock %}
+{% block content %}
+<div class="text-center mt-5">
+    <h1>Welcome, {{ user.username }}!</h1>
+    <p class="lead">Track your expenses easily and stay on budget.</p>
+    <a href="{% url 'expense_list' %}" class="btn btn-primary btn-lg mt-3">
+        View My Expenses
+    </a>
+    <a href="{% url 'add_expense' %}" class="btn btn-success btn-lg mt-3">
+        Add Expense
+    </a>
+</div>
+{% endblock %}

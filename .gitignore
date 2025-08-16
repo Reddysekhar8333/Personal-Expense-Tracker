@@ -1,0 +1,31 @@
+# database_super_user = {
+# databse_user_name : reddysekhar,
+# email_address : srsekhar8333@gmail.com,
+# password : 12345678
+# }
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+# Virtual environment
+venv/
+ENV/
+env/
+.env
+PET/
+
+
+*/migrations/__pycache__/
+*/migrations/*.py
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# Django stuff
+*.log
+media/
+staticfiles/
